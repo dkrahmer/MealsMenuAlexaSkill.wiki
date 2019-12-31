@@ -1,7 +1,11 @@
 The Meals Menu Alexa Skill provides read access to your personal Meals Menu Google Sheet. Follow the instructions below to get started with your own Meals Menu.
 
-Prerequisites: An Alexa compatible device, a free Google account, desktop web browser recommended
+Prerequisites:
+   * An Alexa compatible device
+   * A free Google account
+   * A desktop web browser (recommended over mobile)
 
+Meals Menu setup instructions:
 1. Enable the "Meals Menu" skill on your Alexa device by saying "Alexa, launch Meals Menu". When the skill is enabled Alexa should ask "Which meal and day would you like to know?". Just say "Exit" and complete the rest of the setup below.
 2. Create your personal "Meals Menu" Google sheet:
    * Navigate to the "Meals Menu Template" Google sheet: https://docs.google.com/spreadsheets/d/1CeN--2e88JeP_DrmEbDjBlMeG1lMayaU8ZPn52O9tCM
