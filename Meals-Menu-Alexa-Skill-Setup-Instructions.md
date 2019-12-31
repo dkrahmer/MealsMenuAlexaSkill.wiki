@@ -16,7 +16,7 @@ Meals Menu setup instructions:
    * Navigate to yellkey: https://www.yellkey.com
    * Paste the URL in the "full url" testbox then click "generate yellkey"
    * Make a note of the single pronounceable key word that will display below the button. This is your temporary key word that will be used to connect Alexa to your Google sheet. The key word will expire after 5 minutes.
-4. Now that you have your temporary API URL key word we can connect your Google sheet to your Alexa account:
+4. Now that you have your temporary API URL key word we can connect your Meals Menu Google sheet to your Alexa account:
    * Tell Alexa: "Alexa, ask Meal Menu to set the API URL"
    * Alexa will ask "What is your API URL key word?". Respond by clearly stating the key word that was generated from yellkey.
    * Alexa will respond asking for your passphrase. Speak the passphrase that you entered in the Google sheet code from step 1.
