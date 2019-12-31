@@ -1,6 +1,4 @@
-Welcome to the Meals Menu Alexa Skill wiki!
-
-The Meals Menu Alexa Skill provides read access to your Meals Menu Google Sheet. Follow these instructions below to get started with your own Meals Menu.
+The Meals Menu Alexa Skill provides read access to your personal Meals Menu Google Sheet. Follow the instructions below to get started with your own Meals Menu.
 
 Prerequisites: An Alexa compatible device, a free Google account, desktop web browser recommended
 
