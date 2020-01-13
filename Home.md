@@ -24,5 +24,5 @@ Meals Menu setup instructions:
    * Alexa will respond asking for your passphrase. Speak the passphrase that you entered in the Google sheet code from step 1.
    * Alexa will respond "The API URL has been set"
 5. Alexa should now be connected to your Meals Menu Google sheet. Do a simple test.
-   * Navigate to the Meals Menu Google sheet and update the first "Week of" date in the sheet to be the current previous Sunday. The "Week of" date must be a Sunday or else Alexa will not be able to read the sheet.
-   * Try it out by telling Alexa: "Alexa, ask Meals Menu what is for breakfast tomorrow"
+   * Navigate to the Meals Menu Google sheet and update the first "Week of" date in the sheet to be the starting date of the current week. The "Week of" date can be any day of the week but is normally a Sunday or Monday.
+   * Try it out by asking Alexa: "Alexa, ask Meals Menu what is for breakfast tomorrow?"
