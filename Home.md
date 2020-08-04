@@ -10,6 +10,7 @@ Prerequisites:
 Meals Menu setup instructions:
 1. Enable the "Meals Menu" skill in the Alexa mobile app or on your Alexa device by saying "Alexa, start Meals Menu".  If Alexa asks if you would like to enable, tell her "yes". When the skill is enabled Alexa should respond with "Which meal and day would you like to know?". Just say "Alexa, exit" and complete the rest of the instructions below.
 2. Create your personal "Meals Menu" Google sheet:
+   * Login to your Google account, if you are not already logged in.
    * Navigate to the "Meals Menu Template" Google sheet: https://docs.google.com/spreadsheets/d/1CeN--2e88JeP_DrmEbDjBlMeG1lMayaU8ZPn52O9tCM
    * Click: File > Make a Copy, then type a name that you want to use for the sheet and click "OK"
    * After your copy of the sheet loads, click: Tools > Script Editor
