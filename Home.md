@@ -43,11 +43,13 @@ Meals Menu setup instructions:
 5. Alexa is now connected to your Meals Menu Google sheet. Do a simple test.
    - Navigate to your new Meals Menu Google sheet and update the first "Week of" date in the sheet to the starting date of the previous week. The "Week of" date can be any day of the week but is normally a Sunday or Monday.
    - Try it out. Here are a few sample questions that Meals Menu knows how to answer:
-     - Alexa, ask Meals Menu what are we going to eat?
-     - Alexa, ask Meals Menu what is for supper?
-     - Alexa, ask Meals Menu what are we eating tomorrow?
-     - Alexa, ask Meals Menu what is for breakfast next Wednesday?
-     - Alexa, ask Meals Menu what was for dinner yesterday?
-     - Alexa, ask Meals Menu what did we eat on <date>?
-     - Alexa, ask Meals Menu when was the last time we had pizza?
-     - Alexa, ask Meals Menu when is the next time we are going to eat chicken?
+     - Meals by date
+       - Alexa, ask Meals Menu what are we going to eat?
+       - Alexa, ask Meals Menu what is for supper?
+       - Alexa, ask Meals Menu what are we eating tomorrow?
+       - Alexa, ask Meals Menu what is for breakfast next Wednesday?
+       - Alexa, ask Meals Menu what was for dinner yesterday?
+       - Alexa, ask Meals Menu what did we eat on (date)?
+     - Date by meal description
+       - Alexa, ask Meals Menu when was the last time we had pizza?
+       - Alexa, ask Meals Menu when is the next time we are going to eat chicken?
