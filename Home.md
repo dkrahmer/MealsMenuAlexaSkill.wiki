@@ -40,6 +40,6 @@ Meals Menu setup instructions:
    - Alexa will ask "What is your API URL keyword?". Respond by clearly stating the keyword that was generated from yellkey.
    - Alexa will respond asking for your passphrase. Speak the passphrase that you entered in the Google sheet code from step 1.
    - Alexa will respond "The API URL has been set"
-5. Alexa is now be connected to your Meals Menu Google sheet. Do a simple test.
-   - Navigate to the Meals Menu Google sheet and update the first "Week of" date in the sheet to the starting date of the current week. The "Week of" date can be any day of the week but is normally a Sunday or Monday.
+5. Alexa is now connected to your Meals Menu Google sheet. Do a simple test.
+   - Navigate to your new Meals Menu Google sheet and update the first "Week of" date in the sheet to the starting date of the current week. The "Week of" date can be any day of the week but is normally a Sunday or Monday.
    - Try it out by asking Alexa: "Alexa, ask Meals Menu what is for breakfast tomorrow?"
