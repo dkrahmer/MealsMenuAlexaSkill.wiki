@@ -26,9 +26,9 @@ Meals Menu setup instructions:
      - A warning will show that indicates the app isn't verified. Click Advanced then click the gray "Go to Meals Menu API Code (unsafe)". (This is safe, I promise. You can read through the API code if you have doubts.)
      - An "Allow" button should now be visible. Click the "Allow" button.
        - Note: You should receive a "Security alert" from Google letting you know that Meals Menu API Code was granted access. You are in control of the "Meals Menu API Code" code files and there is no other external control.
-     - You will likely see a "Function execution has timed out" error message. Click the "Run" button again and it should work.
+     - If you see a "Function execution has timed out" error message. Click the "Run" button again and it should work.
    - Deploy the API
-     - Click in the header above: Deploy > New deployment > Deploy
+     - Click in the header above the script code: Deploy > New deployment > Deploy
      - Your personal Meals Menu web API URL will be shown to you. Click the "Copy" button next to the blue URL then click "Done".
        - Note: You can find this API URL later by clicking Deploy > Manage deployments
 3. Create a yellkey short URL for your personal Meals Menu URL:
