@@ -13,7 +13,7 @@ Meals Menu setup instructions:
 1. Enable the "Meals Menu" skill in the Alexa mobile app or on your Alexa device by saying "Alexa, start Meals Menu".  If Alexa asks if you would like to enable, tell her "yes". When the skill is enabled Alexa should respond with "Which meal and day would you like to know?". Just say "Alexa, exit" and complete the rest of the instructions below.
 2. Create your personal "Meals Menu" Google sheet and API:
    - Login to your Google account, if you are not already logged in.
-   - In a new browser windows, navigate to the "Meals Menu Template" Google sheet: https://docs.google.com/spreadsheets/d/1CeN--2e88JeP_DrmEbDjBlMeG1lMayaU8ZPn52O9tCM
+   - In a new browser window, navigate to the "Meals Menu Template" Google sheet: https://docs.google.com/spreadsheets/d/1CeN--2e88JeP_DrmEbDjBlMeG1lMayaU8ZPn52O9tCM
    - Click: File > Make a copy, then type a name that you want to use for your sheet and click "OK"
    - After your copy of the Google sheet loads, click: Extensions > Apps Script
    - Set your secret passphrase
@@ -34,7 +34,7 @@ Meals Menu setup instructions:
      - Your personal Meals Menu web API URL will be shown to you. Click the "Copy" button next to the blue URL then click "Done".
        - Note: You can find this API URL later by clicking Deploy > Manage deployments
 3. Create a yellkey short URL for your personal Meals Menu URL:
-   - In a new browser windows, navigate to yellkey: https://www.yellkey.com
+   - In a new browser window, navigate to yellkey: https://www.yellkey.com
    - Paste the URL in the "full url" textbox, select 1 hour from the drop down list, then click "generate yellkey"
    - Make a note of the keyword that will display below the button. This is your temporary keyword that will be used to connect Alexa to your personal Meals Menu Google sheet. The keyword will expire after the amount of time you selected.
 4. Connect your Meals Menu Google sheet to your Alexa account:
