@@ -55,3 +55,6 @@ Meals Menu setup instructions:
      - Date by meal description
        - Alexa, ask Meals Menu when was the last time we had pizza?
        - Alexa, ask Meals Menu when is the next time we are going to eat chicken?
+6. Set preferred meal names (optional)
+   - Spoken meal names can be change by saying "Alexa, ask Meals Menu to set meal names."
+   - Meal names in the Google sheet can be change as long as the number of meals and order remain the same.
