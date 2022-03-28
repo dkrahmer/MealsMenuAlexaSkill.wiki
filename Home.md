@@ -1,4 +1,4 @@
-# Meals Menu Alexa Skill Setup Instructions
+# Meals Menu Alexa Skill Setup Instructions 
 
 The Meals Menu Alexa Skill provides read access to your personal Meals Menu Google Sheet. Follow the instructions below to get started with your own Meals Menu.
 
@@ -33,14 +33,14 @@ Meals Menu setup instructions:
      - Click in the header above the script code: Deploy > New deployment > Deploy
      - Your personal Meals Menu web API URL will be shown to you. Click the "Copy" button next to the blue URL then click "Done".
        - Note: You can find this API URL later by clicking Deploy > Manage deployments
-3. Create a yellkey short URL for your personal Meals Menu URL:
+3. Create a yellkey short URL for your personal Meals Menu API URL:
    - In a new browser window, navigate to yellkey: https://www.yellkey.com
    - Paste the URL in the "full url" textbox, select 1 hour from the drop down list, then click "generate yellkey"
    - Make a note of the keyword that will display below the button. This is your temporary keyword that will be used to connect Alexa to your personal Meals Menu Google sheet. The keyword will expire after the amount of time you selected.
 4. Connect your Meals Menu Google sheet to your Alexa account:
    - Tell Alexa: "Alexa, ask Meals Menu to setup"
    - Alexa will ask "What is your API URL keyword?". Respond by clearly stating the keyword that was generated from yellkey.
-   - Alexa will respond asking for your passphrase. Speak the passphrase that you entered in the Google sheet code from step 1.
+   - Alexa will respond asking for your passphrase. Speak the passphrase that you entered in the Google sheet code from step 2.
    - Alexa will respond "The API URL has been set"
 5. Alexa is now connected to your Meals Menu Google sheet. Do a simple test.
    - Navigate to your new Meals Menu Google sheet and update the first "Week of" date in the sheet to the starting date of the previous week. The "Week of" date can be any day of the week but is normally a Sunday or Monday.
